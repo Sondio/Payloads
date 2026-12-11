@@ -40,6 +40,19 @@
       "checksum": "",
       "author": "Sondio",
       "icon_key": "trophymanager"
+    },
+	{
+      "name": "SpotifyPatcher",
+      "filename": "SpotifyPatcher-v0.1.elf",
+      "url": "",
+	  "source": "",
+      "description": "PS5 Spotify patcher for version 01.007.000",
+      "version": "0.1",
+      "last_update": "2026-10-26",
+      "category": "Utilities & Tools",
+      "checksum": "",
+      "author": "Sondio",
+      "icon_key": "spotifypatcher"
     }
   ]
 }
