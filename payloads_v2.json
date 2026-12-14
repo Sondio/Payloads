@@ -58,7 +58,7 @@
       "name": "NanoDNS+",
       "filename": "NanoDNS+_PS5.elf",
       "url": "",
-	  "source": "https://github.com/Sondio/NanoDNS-Plus",
+	  "source": "https://github.com/Sondio/NanoDNS-Plus/releases",
       "description": "PS5 UDP DNS proxy with embedded UI",
       "version": "0.4.1",
       "last_update": "2026-12-14",
